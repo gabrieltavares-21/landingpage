@@ -7,21 +7,21 @@ format:
 
 ::: {.project}
 
-### 📊 Processos G0-ARMA e KB-ARMA aplicados ao índice de vegetação RVI
+### 📊 Trabalho De Conclusão de Curso
 
-**Financiador:** CNPq – PIBIC  
+**Instituição:** Universidade Estadual da Paraíba
 **Período:** 2025–2026  
-**Coordenação:** Prof. Dr. Pedro M. Almeida-Junior  
+**Orientador:** Prof. Dr. Pedro M. Almeida-Junior  
 
 **Objetivo**  
-Desenvolver modelos G0-ARMA e KB-ARMA para predição de índices de vegetação RVI em dados SAR.
+Aplicar a Análise Multivariada com a técnica de agrupamentos (cluster) para formar o grupo dos fundos de investimento imobiliário mais influentes do Brasil.
 
 **Equipe**
 - Prof. Dr. Pedro M. Almeida-Junior  
-- Elizeu Silva Medeiros  
+- Gabriel Tavares Nascimento 
 
 **Resultados Esperados**
-- Submissão de 1 artigo para periódico internacional  
+- Cumprir os requisitos para concluir a cadeira de TCC II e realizar a defesa.
 
 :::
 

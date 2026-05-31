@@ -10,17 +10,17 @@ format:
 ### 🌱 Classificadores para Séries Temporais de dados SAR
 
 **Financiador:** CNPq – PIBIC  
-**Período:** 2025–2026  
-**Coordenação:** Prof. Dr. Pedro M. Almeida-Junior  
+**Período:** 2024–2025  
+**Coordenação:** Divanilda Maia Esteves
 
 **Objetivo**  
-Desenvolver novos classificadores baseados em medidas de divergência para séries temporais em dados SAR.
+O objetivo foi estudar a teoria por trás dos modelos probabilísticos discretos e aplicar a conjuntos de dados, onde foi possível aplicar os modelos para dados médios de precipitação no estado de Pernambuco utilizando a distribuição Poisson, dados de sinistros e óbitos de trânsito nas cidades de Campina Grande e João Pessoa utilizando a distribuição Binomial, e dados de acesso a internet por crianças e adolescentes utilizando a Binomial Negativa.
 
 **Equipe**
-- Prof. Dr. Pedro M. Almeida-Junior  
-- Ítalo Gabriel da Silva  
+- Profa. Dra. Divanilda Maia Esteves 
+- Gabriel Tavares Nascimento
 
-**Resultados Esperados**
-- Submissão de 1 artigo para periódico internacional  
+**Resultados Obtidos**
+- Apresentação de Poster no EPBEST em João Pessoa 
 
 :::

@@ -1,7 +1,6 @@
 ---
-title: "Prof. Pedro M. Almeida-Junior"
-subtitle: "Professor & Pesquisador | Departamento de Estatística | UEPB"
-image: figuras/profile2.jpg
+title: "Gabriel Tavares Nascimento"
+subtitle: "UEPB"
 about:
   template: jolla
   links:
@@ -23,7 +22,7 @@ format:
 
 ## Sobre mim
 
-Sou professor e pesquisador no Departamento de Estatística da Universidade Estadual da Paraíba (UEPB). Atuo também como Estatístico/Cientista de dados na Capgemini Brasil. Gosto de desenvolver pesquisas nas áreas de Regressão e Séries Temporais. Também gosto de atuar no mercado de trabalho desenvolvendo modelos de *Machine Learning*  no setor bancário. 
+Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabiidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação. 
 
 ### Áreas de Interesse
 
@@ -36,8 +35,8 @@ Sou professor e pesquisador no Departamento de Estatística da Universidade Esta
 :::
 
 ::: {.areas}
-<span>Sensoriamento Remoto (SAR)</span>
-<span>Estatística Espacial</span>
+<span>Probabilidade</span>
+<span>Processos Estocásticos</span>
 :::
 
 ### Formação
@@ -45,52 +44,14 @@ Sou professor e pesquisador no Departamento de Estatística da Universidade Esta
 ::: {.grid}
 
 ::: {.g-col-4}
-**PhD em Estatística**  
-UFPE | 2021
-:::
-
-::: {.g-col-4}
-**Mestrado em Estatística**  
-UFPE | 2016
-:::
-
-::: {.g-col-4}
 **Bacharelado em Estatística**  
-UFPB | 2014
+UEPB | 2021-2026
 :::
 
 :::
 
 ### Destaques Recentes
 
-```{r}
-#| echo: false
-#| warning: false
-#| message: false
-library(DT)
-library(dplyr)
 
-# Dados das publicações recentes (você pode carregar de um CSV)
-publicacoes_recentes <- data.frame(
-  Ano = c(2023, 2022, 2021),
-  Titulo = c(
-    "Generalized gamma ARMA process for synthetic aperture radar amplitude and intensity data",
-    "K-Bessel regression model for speckled data", 
-    "ARMA process for speckled data"
-  ),
-  Journal = c("Environmetrics", "JAS", "JSCS"),
-  Impacto = NA
-)
-
-DT::datatable(
-  publicacoes_recentes,
-  options = list(
-    pageLength = 5,
-    dom = 't',
-    columnDefs = list(list(className = 'dt-center', targets = c(0, 3)))
-  ),
-  rownames = FALSE
-)
-```
 
 ---
