@@ -1,0 +1,36 @@
+---
+title: "Projetos de Pesquisa"
+format:
+  html:
+    css: styles.css
+---
+
+::: {.project}
+
+### 🌱 Análise de dados de necessidade de irrigação
+
+**Período:** Maio - Agosto, 2026  
+**Coordenação:** Pedro Monteiro de Almeida Junior
+
+**Equipe**
+- Alice Vitoria Fernandes dos Santos
+- Gabriel Tavares Nascimento
+
+**Resultados Obtidos**
+- Deploy de uma API para disponibilizar modelos de regressão logística e random forest para previsão de necessidade de irrigação em culturas agrícolas. Utilizando o FastAPI, Uvicorn, Dockerfile e Render para a realização do deploy da API.
+
+-Website com informações sobre o banco de dados, análise descritiva, seleção das variáveis e informações do projeto. O site foi desenvolvido utilizando o framework Quarto e hospedado no GitHub Pages.
+
+::: {.projeto-destaque}
+### Sistema Inteligente de Irrigação
+
+<a href="https://gabrieltavares-21.github.io/projeto-irrigacao/home.html" class="botao-projeto">
+  Acessar o site
+</a>
+
+<br>
+
+Se quiser ir direto para a API: <a href="https://irrigacao-api-previsao.onrender.com/docs#/">acessar API</a>
+:::
+
+:::

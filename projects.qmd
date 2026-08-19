@@ -16,6 +16,10 @@ format:
 Análise de Agrupamentos aplicada a dados de Fundos Imobiliários
 :::
 
+::: {.project-card onclick="window.location='projeto3.html'"}
+### 📊 Deploy de uma API
+** Desenvolvimento de uma API para disponibilizar modelos de regressão logística e random forest para previsão de necessidade de irrigação em culturas agrícolas.**
+:::
 
 ## Projetos Concluídos
 

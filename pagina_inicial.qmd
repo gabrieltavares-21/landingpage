@@ -2,17 +2,15 @@
 title: "Gabriel Tavares Nascimento"
 subtitle: "UEPB"
 about:
-  template: jolla
+  image: WhatsApp Image 2026-08-19 at 16.04.40.jpeg
+  template: marquee
   links:
-    - icon: linkedin
-      text: Linkedin
-      href: https://www.linkedin.com/in/seu-usuario/
     - icon: github
       text: Github
-      href: https://github.com/seu-usuario
+      href: https://github.com/gabrieltavares-21
     - icon: envelope
       text: Email
-      href: mailto:seu-email
+      href: mailto:gabriel.tavares.nascimento@aluno.uepb.edu.br
 format:
   html:
     css: styles.css
@@ -22,7 +20,7 @@ format:
 
 ## Sobre mim
 
-Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabiidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação. 
+Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabilidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação. 
 
 ### Áreas de Interesse
 
@@ -47,10 +45,6 @@ Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a ár
 **Bacharelado em Estatística**  
 UEPB | 2021-2026
 :::
-
-:::
-
-### Destaques Recentes
 
 
 

@@ -94,3 +94,11 @@
   color: #2c3e50;
 }
 
+.botao-projeto {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}

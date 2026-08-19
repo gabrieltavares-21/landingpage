@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "pagina_inicial.html",
-    "href": "pagina_inicial.html",
-    "title": "Gabriel Tavares Nascimento",
-    "section": "",
-    "text": "Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabiidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados\n\n\nProbabilidade Processos Estocásticos\n\n\n\n\n\n\nBacharelado em Estatística\nUEPB | 2021-2026"
-  },
-  {
-    "objectID": "pagina_inicial.html#sobre-mim",
-    "href": "pagina_inicial.html#sobre-mim",
-    "title": "Gabriel Tavares Nascimento",
-    "section": "",
-    "text": "Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabiidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados\n\n\nProbabilidade Processos Estocásticos\n\n\n\n\n\n\nBacharelado em Estatística\nUEPB | 2021-2026"
-  },
-  {
     "objectID": "dis_consultoria.html",
     "href": "dis_consultoria.html",
     "title": "Disciplinas",
@@ -28,40 +14,46 @@
     "text": "📊 Informações✏️ Materiais/ListasExercícios\n\n\nCódigo: GRAD.00683| Créditos: 4 | Carga Horária: 60h\nHorário: Seg (18:00-20:00) | Qua (20:00-22:00)\nSala: Seg (A-112p - CCT - Bloco A) e Qua (C-205p - CCT - Bloco C)\n\n\n\n\n\nApresentação do curso\nIntrodução ao Github\nIntrodução ao Python\nEntendimento de Necessidades\n\n\n\n\n\nTutorial VS Code\nTemplate Entrevista\nTemplate Briefing"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projetos de Pesquisa",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "**Trabalho de Conclusão de Curso Análise de Agrupamentos aplicada a dados de Fundos Imobiliários\n\n\n\n\n\nCNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
-    "crumbs": [
-      "Início",
-      "Pesquisa",
-      "Projetos de Pesquisa"
-    ]
+    "text": "Nome: Gabriel Tavares Nascimento\nLattes: http://lattes.cnpq.br/\nEmail: gabriel.tavares.nascimento@aluno.uepb.edu.br"
   },
   {
-    "objectID": "projects.html#projetos-em-andamento",
-    "href": "projects.html#projetos-em-andamento",
-    "title": "Projetos de Pesquisa",
+    "objectID": "cv.html#identificação",
+    "href": "cv.html#identificação",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "**Trabalho de Conclusão de Curso Análise de Agrupamentos aplicada a dados de Fundos Imobiliários\n\n\n\n\n\nCNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
-    "crumbs": [
-      "Início",
-      "Pesquisa",
-      "Projetos de Pesquisa"
-    ]
+    "text": "Nome: Gabriel Tavares Nascimento\nLattes: http://lattes.cnpq.br/\nEmail: gabriel.tavares.nascimento@aluno.uepb.edu.br"
   },
   {
-    "objectID": "projects.html#projetos-concluídos",
-    "href": "projects.html#projetos-concluídos",
+    "objectID": "cv.html#formação-acadêmica",
+    "href": "cv.html#formação-acadêmica",
+    "title": "Curriculum Vitae",
+    "section": "Formação Acadêmica",
+    "text": "Formação Acadêmica\n\nGraduação\n2021-2026: Bacharelado em Estatística\nUniversidade Estadual da Paraíba (UEPB)"
+  },
+  {
+    "objectID": "cv.html#experiência-profissional",
+    "href": "cv.html#experiência-profissional",
+    "title": "Curriculum Vitae",
+    "section": "Experiência Profissional",
+    "text": "Experiência Profissional"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "projeto2.html",
+    "href": "projeto2.html",
     "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "CNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
-    "crumbs": [
-      "Início",
-      "Pesquisa",
-      "Projetos de Pesquisa"
-    ]
+    "text": "🌱 Classificadores para Séries Temporais de dados SAR\nFinanciador: CNPq – PIBIC\nPeríodo: 2024–2025\nCoordenação: Divanilda Maia Esteves\nObjetivo\nO objetivo foi estudar a teoria por trás dos modelos probabilísticos discretos e aplicar a conjuntos de dados, onde foi possível aplicar os modelos para dados médios de precipitação no estado de Pernambuco utilizando a distribuição Poisson, dados de sinistros e óbitos de trânsito nas cidades de Campina Grande e João Pessoa utilizando a distribuição Binomial, e dados de acesso a internet por crianças e adolescentes utilizando a Binomial Negativa.\nEquipe - Profa. Dra. Divanilda Maia Esteves - Gabriel Tavares Nascimento\nResultados Obtidos - Apresentação de Poster no EPBEST em João Pessoa"
   },
   {
     "objectID": "projeto1.html",
@@ -99,45 +91,60 @@
     "text": "Localização\nSanta Cruz do Capibaribe, Pernambuco, Brasil"
   },
   {
-    "objectID": "projeto2.html",
-    "href": "projeto2.html",
+    "objectID": "projeto3.html",
+    "href": "projeto3.html",
     "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "🌱 Classificadores para Séries Temporais de dados SAR\nFinanciador: CNPq – PIBIC\nPeríodo: 2024–2025\nCoordenação: Divanilda Maia Esteves\nObjetivo\nO objetivo foi estudar a teoria por trás dos modelos probabilísticos discretos e aplicar a conjuntos de dados, onde foi possível aplicar os modelos para dados médios de precipitação no estado de Pernambuco utilizando a distribuição Poisson, dados de sinistros e óbitos de trânsito nas cidades de Campina Grande e João Pessoa utilizando a distribuição Binomial, e dados de acesso a internet por crianças e adolescentes utilizando a Binomial Negativa.\nEquipe - Profa. Dra. Divanilda Maia Esteves - Gabriel Tavares Nascimento\nResultados Obtidos - Apresentação de Poster no EPBEST em João Pessoa"
+    "text": "🌱 Análise de dados de necessidade de irrigação\nPeríodo: Maio - Agosto, 2026\nCoordenação: Pedro Monteiro de Almeida Junior\nEquipe - Alice Vitoria Fernandes dos Santos - Gabriel Tavares Nascimento\nResultados Obtidos - Deploy de uma API para disponibilizar modelos de regressão logística e random forest para previsão de necessidade de irrigação em culturas agrícolas. Utilizando o FastAPI, Uvicorn, Dockerfile e Render para a realização do deploy da API.\n-Website com informações sobre o banco de dados, análise descritiva, seleção das variáveis e informações do projeto. O site foi desenvolvido utilizando o framework Quarto e hospedado no GitHub Pages.\n\n\nSistema Inteligente de Irrigação\n Acessar o site \n\nSe quiser ir direto para a API: acessar API"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "About this site"
+    "text": "**Trabalho de Conclusão de Curso Análise de Agrupamentos aplicada a dados de Fundos Imobiliários\n\n\n\n** Desenvolvimento de uma API para disponibilizar modelos de regressão logística e random forest para previsão de necessidade de irrigação em culturas agrícolas.**\n\n\n\n\n\nCNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
+    "crumbs": [
+      "Início",
+      "Pesquisa",
+      "Projetos de Pesquisa"
+    ]
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "projects.html#projetos-em-andamento",
+    "href": "projects.html#projetos-em-andamento",
+    "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "Nome: Gabriel Tavares Nascimento\nLattes: http://lattes.cnpq.br/\nEmail: gabriel.tavares.nascimento@aluno.uepb.edu.br"
+    "text": "**Trabalho de Conclusão de Curso Análise de Agrupamentos aplicada a dados de Fundos Imobiliários\n\n\n\n** Desenvolvimento de uma API para disponibilizar modelos de regressão logística e random forest para previsão de necessidade de irrigação em culturas agrícolas.**\n\n\n\n\n\nCNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
+    "crumbs": [
+      "Início",
+      "Pesquisa",
+      "Projetos de Pesquisa"
+    ]
   },
   {
-    "objectID": "cv.html#identificação",
-    "href": "cv.html#identificação",
-    "title": "Curriculum Vitae",
+    "objectID": "projects.html#projetos-concluídos",
+    "href": "projects.html#projetos-concluídos",
+    "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "Nome: Gabriel Tavares Nascimento\nLattes: http://lattes.cnpq.br/\nEmail: gabriel.tavares.nascimento@aluno.uepb.edu.br"
+    "text": "CNPq – PIBIC (2024–2025)\nModelos Probabilísticos Discretos e Aplicações",
+    "crumbs": [
+      "Início",
+      "Pesquisa",
+      "Projetos de Pesquisa"
+    ]
   },
   {
-    "objectID": "cv.html#formação-acadêmica",
-    "href": "cv.html#formação-acadêmica",
-    "title": "Curriculum Vitae",
-    "section": "Formação Acadêmica",
-    "text": "Formação Acadêmica\n\nGraduação\n2021-2026: Bacharelado em Estatística\nUniversidade Estadual da Paraíba (UEPB)"
+    "objectID": "pagina_inicial.html",
+    "href": "pagina_inicial.html",
+    "title": "Gabriel Tavares Nascimento",
+    "section": "",
+    "text": "Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabilidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados\n\n\nProbabilidade Processos Estocásticos\n\n\n\n\n\n\nBacharelado em Estatística\nUEPB | 2021-2026"
   },
   {
-    "objectID": "cv.html#experiência-profissional",
-    "href": "cv.html#experiência-profissional",
-    "title": "Curriculum Vitae",
-    "section": "Experiência Profissional",
-    "text": "Experiência Profissional"
+    "objectID": "pagina_inicial.html#sobre-mim",
+    "href": "pagina_inicial.html#sobre-mim",
+    "title": "Gabriel Tavares Nascimento",
+    "section": "",
+    "text": "Sou estudante de Estatística na Universidade Estadual da Paraíba (UEPB), a área que mais me interessou no decorrer dos estudos é a Probabilidade e Estatística Aplicada. Já fui monitor da disciplina de Probabilidade III, Realizei projeto de Iniciação Científica com o tema de Modelos Probabilísticos Discretos, atualmente estou terminando a graduação.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados\n\n\nProbabilidade Processos Estocásticos\n\n\n\n\n\n\nBacharelado em Estatística\nUEPB | 2021-2026"
   }
 ]
